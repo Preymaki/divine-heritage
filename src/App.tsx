@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react'
 import { Navigate, Routes, Route } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import RootLayout from '@layouts/RootLayout'
 import AdminLayout from '@layouts/AdminLayout'
 import DashboardLayout from '@layouts/DashboardLayout'
@@ -69,6 +70,7 @@ export default function App() {
   return (
     <>
       <ScrollToTop />
+      <Analytics />
       <Routes>
 
         {/* ── Public site ─────────────────────────────────────────────── */}
